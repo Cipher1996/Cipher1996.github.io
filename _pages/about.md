@@ -19,10 +19,10 @@ Dr. **Xinpeng Ding** is a Professor at [Xidian University](https://www.xidian.ed
 His research interests include **Embodied AI**, **Video Understanding**, **Multimodal Large Language Models**, **Computer Vision**, and **Medical Image Processing**. He has published papers at top-tier venues including IJCV,CVPR, ICCV, ECCV, ICML, ICLR, TIP, TMI, and etc.
 
 <p style="font-size: 18px; font-weight: 700; color: #8B0000; background-color: #FFF5F5; padding: 10px 14px; border-left: 5px solid #8B0000; border-radius: 6px;">
-  🔥 Openings: I am recruiting undergraduate interns.
+  🔥 Openings: I am recruiting one Ph.D. student for Fall 2027 and undergraduate interns.
 </p>
 
-I am recruiting one Ph.D. student for Fall 2027. Prospective undergraduate interns and students interested in embodied intelligence, multimodal large language models, video understanding, or medical AI are also welcome to reach out.
+Prospective undergraduate interns and students interested in embodied intelligence, multimodal large language models, video understanding, or medical AI are also welcome to reach out.
 
 # 🔥 News
 
