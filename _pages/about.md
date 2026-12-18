@@ -22,7 +22,7 @@ His research interests include **Embodied AI**, **Video Understanding**, **Multi
   🔥 Openings: I am recruiting undergraduate interns.
 </p>
 
-Prospective undergraduate interns and students interested in embodied intelligence, multimodal large language models, video understanding, or medical AI are welcome to reach out.
+I am recruiting one Ph.D. student for Fall 2027. Prospective undergraduate interns and students interested in embodied intelligence, multimodal large language models, video understanding, or medical AI are also welcome to reach out.
 
 # 🔥 News
 
